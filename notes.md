@@ -1,0 +1,1 @@
+SESSION_TIMEOUT_MINUTES changed from 15 to 60
